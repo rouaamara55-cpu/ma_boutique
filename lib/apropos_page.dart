@@ -12,8 +12,8 @@ class AproposPage extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset('assets/logo.png', height: 120),
-            const Text('AMARA ROUA'),
-            const Text('groupe c'),
+            const Text('Roua amara'),
+                        const Text('Groupe : L-GL 3C.FR - SG1'),
           ],
         ),
       ),
